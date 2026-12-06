@@ -11,7 +11,7 @@ Nhánh `main` tổng hợp các phần đã có trên TV1–TV5. Các nhánh th�
 | TV2 | `TV2/tao_du_lieu.py` | 6.1 - Dữ liệu chung |
 | TV3 | `TV3_ITS/mo_phong_anpr.py` | 6.3 - ANPR |
 | TV4 | `mo_phong_phoi_hop.py` | 6.4 - Phối hợp |
-| TV5 | `test.py` | 6.5 - Tổng hợp, biểu đồ |
+| TV5 | `tong_hop_ket_qua.py` | 6.5 - Tổng hợp, biểu đồ |
 
 ## Chạy chương 6
 
@@ -20,10 +20,11 @@ Chạy các lệnh sau tại thư mục gốc của repo, theo đúng thứ tự
 ```bash
 python -m pip install pandas matplotlib
 python TV2/tao_du_lieu.py
-python TV1/mo_phong_rfid.py --xe-dang-ky TV2/du_lieu/xe_dang_ky.csv --luot-xe TV2/du_lieu/luot_xe.csv
-python TV3_ITS/mo_phong_anpr.py --xe-dang-ky TV2/du_lieu/xe_dang_ky.csv --luot-xe TV2/du_lieu/luot_xe.csv
-python mo_phong_phoi_hop.py --luot-xe TV2/du_lieu/luot_xe.csv --rfid TV1/ket_qua/ket_qua_rfid.csv --anpr TV3_ITS/ket_qua/ket_qua_anpr.csv
-python test.py
+python TV1/mo_phong_rfid.py --xe-dang-ky TV2/du_lieu/xe_dang_ky.csv --luot-xe TV2/du_lieu/luot_xe.csv --output ket_qua_rfid.csv
+python TV3_ITS/mo_phong_anpr.py --xe-dang-ky TV2/du_lieu/xe_dang_ky.csv --luot-xe TV2/du_lieu/luot_xe.csv --output ket_qua_anpr.csv
+python mo_phong_phoi_hop.py --luot-xe TV2/du_lieu/luot_xe.csv --rfid ket_qua_rfid.csv --anpr ket_qua_anpr.csv
+python -c "import shutil; shutil.copyfile('TV2/du_lieu/luot_xe.csv', 'luot_xe.csv')"
+python tong_hop_ket_qua.py --data-dir .
 ```
 
 Phần 6.5 sử dụng dữ liệu chung TV2 và đối chiếu kết quả với các file do TV1, TV3, TV4 tạo ra. Hai bảng CSV tổng hợp và biểu đồ được lưu tại thư mục gốc.
