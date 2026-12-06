@@ -17,19 +17,19 @@ try:
 except NameError:                       # chạy trong notebook / trình chạy không có __file__
     THU_MUC = Path.cwd()
 
-FILE_DANG_KY = THU_MUC / "xe_dang_ky.csv"
-FILE_LUOT_XE = THU_MUC / "luot_xe.csv"
+FILE_DANG_KY = THU_MUC / "TV2" / "du_lieu" / "xe_dang_ky.csv"
+FILE_LUOT_XE = THU_MUC / "TV2" / "du_lieu" / "luot_xe.csv"
 FILE_RA_BANG = THU_MUC / "ket_qua_6_5_so_sanh.csv"
 FILE_RA_CHI_TIET = THU_MUC / "ket_qua_6_5_chi_tiet.csv"
 FILE_RA_HINH = THU_MUC / "bieu_do_6_5.png"
 
 # Kết quả của các thành viên khác (nếu có thì đối chiếu chéo, không có thì bỏ qua)
 FILE_THANH_VIEN = {
-    "RFID": THU_MUC / "ket_qua_rfid.csv",
-    "ANPR": THU_MUC / "ket_qua_anpr.csv",
-    "KET_HOP": THU_MUC / "ket_qua_6_4.csv",
+    "RFID": THU_MUC / "TV1" / "ket_qua" / "ket_qua_rfid.csv",
+    "ANPR": THU_MUC / "TV3_ITS" / "ket_qua" / "ket_qua_anpr.csv",
+    "KET_HOP": THU_MUC / "ket_qua_phoi_hop.csv",
 }
-TU_TAO_DU_LIEU_MAU = True      # True: nếu thiếu 2 file đầu vào thì tạo bộ dữ liệu 6.1 để chạy thử
+TU_TAO_DU_LIEU_MAU = False      # True: nếu thiếu 2 file đầu vào thì tạo bộ dữ liệu 6.1 để chạy thử
 
 CHAP_NHAN = "CHAP_NHAN"
 CHUYEN_XM = "CHUYEN_XAC_MINH"

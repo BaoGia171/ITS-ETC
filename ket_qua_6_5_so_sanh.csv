@@ -1,0 +1,4 @@
+﻿Phương án,Tổng lượt,Đúng tự động,Chấp nhận sai,Chuyển xác minh,Tỷ lệ đúng tự động (%),Tỷ lệ chấp nhận sai (%),Tỷ lệ chuyển xác minh (%),Tỷ lệ tự động chấp nhận (%),Độ chính xác trong nhóm tự động (%)
+PA1 - RFID,12,5,3,4,41.67,25.0,33.33,66.67,62.5
+PA2 - Biển số (ANPR),12,5,3,4,41.67,25.0,33.33,66.67,62.5
+PA3 - Kết hợp hai nguồn,12,2,1,9,16.67,8.33,75.0,25.0,66.67
